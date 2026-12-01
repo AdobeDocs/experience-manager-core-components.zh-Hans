@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Implementation
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 16bb25a40209343edaeddb9948a58d921d3defe3
+source-git-commit: a002a5c6926cd8583dff84195f406c8f53d65a7f
 workflow-type: tm+mt
-source-wordcount: '4354'
+source-wordcount: '4390'
 ht-degree: 93%
 ---
 # 核心组件版本 {#core-components-versions}
@@ -54,6 +54,7 @@ ht-degree: 93%
 
 | 发行版本 | 描述 | AEM 6.4 | AEM 6.5 | AEM 6.5 LTS | AEM as a Cloud Service | Java | 发布日期 |
 |---|---|---|---|---|---|---|---|
+| [2.34.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.34.0) | 此版本介绍了一些底层改进和更新 | - | 6.5.21.0+ | 6.5 LTS GA | 连续 | 8, 11, 17, 21 | 2026年11月30日 |
 | [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | 此发行版本解决了与内容片段相关的组件的大量改进问题，并引入了[内容AI 搜索组件](/help/components/ai-search.md)的版本2。 | - | 6.5.21.0+ | 6.5 LTS GA | 连续 | 8, 11, 17, 21 | 2026年10月5日 |
 | [2.32.8](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.8) | 此发行版本在AMS上启用[内容AI 搜索组件](/help/components/ai-search.md)。 | - | 6.5.21.0+ | 6.5 LTS GA | 连续 | 8, 11, 17, 21 | 2026年9月8日 |
 | [2.32.6](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.32.6) | 此版本解决了错误修复问题。 | - | 6.5.21.0+ | 6.5 LTS GA | 连续 | 8, 11, 17, 21 | 2026年8月10日 |

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Mobile experience
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 16bb25a40209343edaeddb9948a58d921d3defe3
+source-git-commit: a002a5c6926cd8583dff84195f406c8f53d65a7f
 workflow-type: tm+mt
 source-wordcount: '1080'
 ht-degree: 98%
@@ -134,7 +134,7 @@ ht-degree: 98%
 
 | 核心组件版本 | AEM as a Cloud Service | AEM 6.5 LTS | AEM 6.5 | Java SE 版本 | Maven 版本 |
 |---|---|---|---|---|---|
-| [2.33.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.33.0) | 连续 | 6.5 LTS GA | 6.5.21.0+ | 8, 11, 17, 21 | 3.3.9 和更高版本 |
+| [2.34.0](https://github.com/adobe/aem-core-wcm-components/releases/tag/core.wcm.components.reactor-2.34.0) | 连续 | 6.5 LTS GA | 6.5.21.0+ | 8, 11, 17, 21 | 3.3.9 和更高版本 |
 
 有关以前的核心组件版本的要求，请参阅[核心组件版本](versions.md)。
 
